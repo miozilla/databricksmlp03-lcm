@@ -3,6 +3,7 @@ databricksmlp03-lcm : | Model Development Lifecycle Management | Databricks, MLf
 
 
 ## Objectives
+- Track experiments with MLflow, register models in Unity Catalog & manage versions with aliases.
 - Train and log models using MLflow
 - Track experiments and view runs using MLflow UI
 - Register a model in Unity Catalog
